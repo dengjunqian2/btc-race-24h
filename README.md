@@ -1,3 +1,6 @@
+[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/dengjunqian2/btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/dengjunqian2/btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 # BTC 24h race bot
 
 Entry for the make.fun BTC race `btc-race-24h-20261201-1800` ($100 pool,
